@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=
+    , initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" type="text/css" href="home1.css">
+    <meta name="viewport" content="width=divice-width, initial-scale=1.0">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.50/css/all.min.css">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1" />
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+     
+<body dir="rtl">
+
+    <!-- =====HEADER=====-->
+<header class="header">
+<div class="container nav">
+    <a href="#logo" class="logo"> هوش آزما </a>
+    <div>
+    <nav class="menu"> 
+       <a href="../home1/home1.html"> خانه </a> 
+        <a href="../home2/home2.html"> آموزش ها </a>
+       <a href="#"> آزمون ها </a>
+       <a href="../About us/about us.html"> درباره ما </a>            
+    </nav>
+   </div>
+
+    <button class="btn"> ورود/ثبت نام </button>
+
+</div>
+</header>
+    
+     <!--=====HERO SECTION=====-->
+<section class="hero">
+    <div class="container hero-content"> 
+       <div class="hero-text">
+          <h1>یادگیری آسان با ما</h1>
+          <p> آموزش آنلاین مدرن برای رشد مهارت ها و آینده حرفه ای شما !</p>
+          <p>یادبگیر، تمرین کن و مهارت هایت را حرفه ای کن.</br>آینده ات همین امروز شروع میشود!</p>
+    </br>
+    </br>    
+    </br>
+          <a href="#tests" class="test"> شروع آزمون</a>
+        </br>
+          <a href="../home2/home2.html" class="test">مشاهده آموزش ها</a>
+       </div>  
+       
+       <div class="hero-image">
+        <img src="photo/copilot_image_1771596065849.jpeg" alt="" class="floathing-img">
+       </div>
+
+    </div>
+</section>
+
+
+</br>
+</br>
+
+ <!--===== Swiper =====-->
+  <section class="features-swiper">
+    <div class="features-layout">
+        <div class="features-slider"></div>
+
+<!--=====متن=====-->
+
+<div>
+ <div class="features-text">
+    <h2>موفقیت اتفاقی نیست!</br>از همین جا شروع میشود.</h2>
+    <p>با هر ویدئو یک مهارت واقعی یاد بگیرید،</br>با هر درس یک قدم به آینده ای که میخواهید نزدیک شوید.</p>
+ </div>
+</div>
+
+
+ <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide">Slide 1</div>
+      <div class="swiper-slide">Slide 2</div>
+      <div class="swiper-slide">Slide 3</div>
+      <div class="swiper-slide">Slide 4</div>
+      <div class="swiper-slide">Slide 5</div>
+      <div class="swiper-slide">Slide 6</div>
+      <div class="swiper-slide">Slide 7</div>
+      <div class="swiper-slide">Slide 8</div>
+      <div class="swiper-slide">Slide 9</div>
+    </div>
+  </div>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+  <!-- Initialize Swiper -->
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      effect: "cards",
+      grabCursor: true,
+    });
+  </script>
+  </div>
+</section>
+
+    <h1 class="neon">سوالات تستی</h1>
+
+
+     <!--=====COURSES=====-->
+<?php 
+$card = 10; 
+?>
+
+<div class="cards-container">
+    <?php for ($i = 1; $i <= $cards; $i++){ ?>
+
+        <div class="card">
+            <h3>آزمون<?php echo $i; ?></h3>
+            <p>توضیح آزمون</p>
+            <a href="#">مشاهده</a>
+        </div>
+    
+                <div class="card">
+            <h3>آزمون<?php echo $i; ?></h3>
+            <p>توضیح آزمون</p>
+            <a href="#">مشاهده</a>
+        </div>
+
+            <div class="card">
+            <h3>آزمون<?php echo $i; ?></h3>
+            <p>توضیح آزمون</p>
+            <a href="#">مشاهده</a>
+        </div>
+
+                    <div class="card">
+            <h3>آزمون<?php echo $i; ?></h3>
+            <p>توضیح آزمون</p>
+            <a href="#">مشاهده</a>
+        </div>
+
+                    <div class="card">
+            <h3>آزمون<?php echo $i; ?></h3>
+            <p>توضیح آزمون</p>
+            <a href="#">مشاهده</a>
+        </div>
+
+                    <div class="card">
+            <h3>آزمون<?php echo $i; ?></h3>
+            <p>توضیح آزمون</p>
+            <a href="#">مشاهده</a>
+        </div>
+
+                    <div class="card">
+            <h3>آزمون<?php echo $i; ?></h3>
+            <p>توضیح آزمون</p>
+            <a href="#">مشاهده</a>
+        </div>
+
+                    <div class="card">
+            <h3>آزمون<?php echo $i; ?></h3>
+            <p>توضیح آزمون</p>
+            <a href="#">مشاهده</a>
+        </div>
+    <?php } ?>
+</div>
+
+
+     <!--=====FOOTER=====-->
+<footer class="footer">
+    <p>مای مدیو:<a href="My.medu.ir" target="_blank">My.medu.ir</a></p>
+    <p>گیت هاب:<a href="https://github.com/di2008blue-dim" target="_blank">https://github.com/di2008blue-dim</a></p>
+    <p>گیت هات:<a href="https://github.com/alpha-1718" target="_blank">https://github.com/alpha-1718</a></p>
+</footer>
+
+</body>
+</html>
+
